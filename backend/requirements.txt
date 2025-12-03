@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+supabase
+google-generativeai
+python-multipart
+python-dotenv
+pandas
+pydantic
+pydantic-settings
